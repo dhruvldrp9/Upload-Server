@@ -1,0 +1,10 @@
+# Large-File Upload Server — dependencies
+# Install with: pip install -r requirements.txt
+
+# Core web framework
+Flask>=2.3.0
+Werkzeug>=2.3.0
+
+# Production-grade WSGI server (cross-platform: Windows / macOS / Linux)
+# Replaces Flask's dev server automatically — better timeouts for huge uploads
+waitress>=2.1.0
